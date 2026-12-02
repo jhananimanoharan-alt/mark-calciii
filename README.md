@@ -1,3 +1,2 @@
-# mark-calciii
-mark cal
-#objective 
+#continuous integration
+the project uses github actions for continuous integration 
