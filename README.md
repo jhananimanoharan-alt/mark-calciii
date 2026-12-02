@@ -1,2 +1,2 @@
-#continuous integration
-the project uses github actions for continuous integration 
+## git version control practices
+this project is maintained using git
